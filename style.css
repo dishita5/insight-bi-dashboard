@@ -1,0 +1,57 @@
+:root {
+  --ink: #17253b;
+  --muted: #64748b;
+  --line: #e2e8f0;
+  --blue: #2563eb;
+  --teal: #0f766e;
+}
+[data-testid="stAppViewContainer"] {background: #f3f6fa;}
+[data-testid="stHeader"] {background: rgba(243,246,250,.94);}
+.block-container {max-width: 1500px; padding: 2.5rem 2.2rem 3.5rem;}
+[data-testid="stSidebar"] {background: #10213b; border-right: 0;}
+[data-testid="stSidebar"] p, [data-testid="stSidebar"] label, [data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2, [data-testid="stSidebar"] h3 {color: #e5edf8;}
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] p {color: #afc3dd;}
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] strong {color:#fff;}
+[data-testid="stSidebar"] [data-baseweb="select"] input,
+[data-testid="stSidebar"] [data-baseweb="input"] input {color:#17253b;}
+[data-testid="stSidebar"] [data-testid="stButton"] button {background:#203754;border-color:#476180;color:#fff;}
+.sidebar-brand {display:flex;align-items:center;gap:12px;margin:8px 0 20px;color:#fff;}
+.brand-icon {width:39px;height:39px;border-radius:11px;background:#3182fa;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;}
+.brand-text {font-size:19px;font-weight:750;line-height:1.15;}
+.brand-sub {font-size:11px;color:#a9bed9;font-weight:400;margin-top:3px;}
+.sidebar-rule {height:1px;background:#304663;margin:22px 0;}
+.hero {background:#10213b;border-radius:18px;padding:25px 30px;display:flex;align-items:center;justify-content:space-between;gap:18px;color:#fff;margin:0 0 6px;position:relative;overflow:hidden;}
+.hero::after {content:"";position:absolute;right:-40px;top:-100px;width:310px;height:310px;border:35px solid rgba(80,151,255,.10);border-radius:50%;pointer-events:none;}
+.hero-main {position:relative;z-index:1;}
+.hero h1 {color:#fff!important;font-size:clamp(24px,3vw,34px);line-height:1.14;margin:0!important;padding:0!important;letter-spacing:-.8px;font-weight:760;}
+.hero p {color:#b9cde6!important;margin:9px 0 0!important;font-size:14px;line-height:1.6;}
+.hero-period {z-index:1;font-size:12px;line-height:1.6;color:#d7e6fd;background:#233d60;border:1px solid #3e5c80;border-radius:10px;padding:11px 15px;white-space:nowrap;}
+.hero-period strong {font-size:13px;color:#fff;}
+.kpi-card {border:1px solid #e0e7f0;background:white;border-radius:15px;padding:17px 18px;min-height:133px;box-shadow:0 3px 10px rgba(22,37,59,.035);}
+.kpi-top {display:flex;justify-content:space-between;align-items:center;gap:7px;}
+.kpi-label {font-size:12px;color:#64748b;font-weight:650;}
+.kpi-icon {font-size:13px;font-weight:750;min-width:34px;height:29px;border-radius:8px;background:#eff6ff;color:#2563eb;display:inline-flex;align-items:center;justify-content:center;}
+.kpi-card.teal .kpi-icon {background:#e4f6f2;color:#0f766e;}
+.kpi-card.violet .kpi-icon {background:#f0ecfb;color:#7351b9;}
+.kpi-card.amber .kpi-icon {background:#fff3da;color:#a16207;}
+.kpi-value {font-size:clamp(24px,2.35vw,34px);letter-spacing:-.65px;font-weight:760;color:#14223a;line-height:1.2;margin-top:12px;white-space:nowrap;}
+.kpi-foot {color:#718198;font-size:11px;margin-top:7px;line-height:1.45;}
+[data-testid="stVerticalBlockBorderWrapper"] > div {border-color:#e1e8f0;}
+[data-testid="stVerticalBlockBorderWrapper"] {background:#fff;border-radius:15px;}
+[data-testid="stPlotlyChart"] {background:transparent;}
+[data-testid="stTabs"] [data-baseweb="tab-list"] {gap:23px;}
+[data-testid="stTabs"] button[role="tab"] {font-weight:650;font-size:14px;padding:11px 3px;}
+[data-testid="stTabs"] button[aria-selected="true"] {color:#2563eb;}
+.chart-title {font-size:16px;font-weight:730;color:#182842;letter-spacing:-.25px;margin:0;}
+.chart-sub {font-size:12px;color:#64748b;margin:3px 0 1px;}
+.result-panel {background:#edf6ff;border:1px solid #ccdefa;border-left:4px solid #2563eb;border-radius:9px;padding:15px 18px;margin-top:10px;}
+.result-panel .result-label {color:#45618a;font-size:12px;}
+.result-panel .result-value {color:#193a73;font-size:25px;font-weight:760;margin-top:3px;}
+.result-panel .result-note {color:#45618a;font-size:13px;margin-top:5px;}
+@media(max-width:800px){
+ .block-container{padding:1.5rem 1rem 2.5rem;}
+ .hero {padding:20px; flex-wrap:wrap;}
+ .hero-period {white-space:normal;}
+ .kpi-value{font-size:28px;}
+}
